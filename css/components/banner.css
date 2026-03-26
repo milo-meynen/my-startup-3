@@ -1,0 +1,10 @@
+.banner {
+    /* Le ../../ est crucial pour sortir de 'components' puis de 'CSS' */
+    background-image: linear-gradient(-225deg, rgba(211,47,47,0.8) 0%, rgba(0,0,0,0.2) 50%), 
+                     url("../../images/background.jpeg"); 
+    background-size: cover;
+    background-position: center;
+    padding: 150px 0px;
+    color: white;
+    text-align: center;
+}

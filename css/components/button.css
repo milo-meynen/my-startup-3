@@ -1,0 +1,15 @@
+.btn-blue {
+    background-color: #D32F2F; /* Rouge Joinville (remplace #003048) */
+    padding: 15px 20px; 
+    border-radius: 4px; 
+    color: white; 
+    font-weight: bold; 
+    font-family: 'Roboto', sans-serif; 
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-blue:hover {
+    background-color: #B71C1C; /* Rouge plus sombre au survol */
+    transition: 0.3s;
+}

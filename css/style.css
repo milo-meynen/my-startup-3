@@ -1,0 +1,32 @@
+/* 1. Import des polices */
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto");
+
+/* 2. Import de tes composants (Vérifie que l'orthographe est exacte) */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* 3. Styles globaux pour corriger le rendu */
+body {
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    margin: 0px;
+    color: #333; /* Gris foncé pour la lecture */
+    background-color: #F7F7F7; /* Un fond très légèrement gris pour faire ressortir les cartes blanches */
+}
+
+/* On force tous les titres en rouge Joinville et au centre */
+h1, h2, h3 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+    color: #D32F2F; 
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Correction des liens pour qu'ils ne soient pas bleus moches */
+a {
+    text-decoration: none;
+}
